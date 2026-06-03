@@ -73,7 +73,6 @@ VillagerScript/
 ├── minecraftLang.py
 ├── README.md
 ├── VillagerScript.pptx
-└── examples/
 ```
 
 ## Inspiration
