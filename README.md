@@ -70,9 +70,17 @@ py minecraftLang.py examples/test.villager
 ```txt
 VillagerScript/
 │
-├── minecraftLang.py
 ├── README.md
+├── minecraftLang.py
 ├── VillagerScript.pptx
+│
+└── examples/
+    ├── hello_number.villager
+    ├── blessed_number.villager
+    ├── ascii_A.villager
+    ├── countdown_loop.villager
+    ├── pointer_demo.villager
+    └── professions_showcase.villager
 ```
 
 ## Inspiration
